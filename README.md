@@ -2,4 +2,4 @@
 
 ## goal
 
-shoot down ether players
+shoot down other players
